@@ -18,7 +18,7 @@
     "react-dom": "^19.2.8",
     "react-i18next": "^18.0.3",
     "react-router-dom": "^7.18.5",
-    "recharts": "^3.11.1"
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
